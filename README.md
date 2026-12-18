@@ -2,9 +2,17 @@
 
 这是一个面向南信大（NUIST）理工科课程实验报告的 Skill。它会根据用户提供的实验指导书、教师规范、原始数据、代码、截图和已有实例，选择合适的课程提示词、模板与参考材料，协助生成并检查 DOCX 和 PDF 报告。
 
+## 课程与任务
+
+[课程登记表](references/course-registry.md) 列出 16 门课程及对应的提示词、模板和来源。新增嵌入式系统与应用、电子测量技术、通信原理、电子线路综合设计、信息安全；后者只整理已有记录并核对防护结论和脱敏情况。电子测量技术按实验主题选用四份模板，通信原理、综合设计和信息安全采用实例提炼的参考版式，不是统一教师模板。
+
+- 续写或合并已有报告：按 [合订与续写](references/multi-experiment-report.md) 保留原章节，核对编号、分页、文件名及各次身份栏。
+- 写仿真报告：按 [MATLAB 与 Simulink](references/matlab-simulink.md) 区分脚本、模型、运行输出和理论值，再按课程检查专业内容。
+- 校验成品：按 [提交前检查](references/docx-pdf-qa.md) 对照 DOCX、PDF 和命名要求。来源说明中的本地旧报告并非安装依赖。
+
 ## 安装 Skill
 
-### 方法一：交给 Agent 安装（推荐）
+### 交给 Agent 安装
 
 1. 打开本仓库的 GitHub 页面，点击绿色的 **Code**，再点击 **Download ZIP**。
 2. 将下载的 ZIP 文件提供给你的 Agent（**例如Codex、WorkBuddy、Zcode、Deepseek Harness等**），并发送下面的请求：
@@ -15,7 +23,7 @@
 
 3. 让 Agent 检查 `SKILL.md` 是否位于 Skill 文件夹的第一层，避免出现重复嵌套的文件夹。
 
-这个 ZIP 包的核心内容是 `SKILL.md`、`references/` 和各课程目录，适合迁移到支持本地 Skill 的 Agent。不同 Agent 的安装目录、调用方式和文档生成能力可能不同；如果 Agent 不支持自动安装，请使用下面的网页复制方法。
+这个 ZIP 包的核心内容是 `SKILL.md`、`references/`、`scripts/` 和各课程目录。不同 Agent 的安装目录、调用方式和文档生成能力可能不同；若需手动安装，按对应平台说明复制完整目录，不要只复制入口文件。
 
 ## 新增课程
 如果你有更多的改进建议or愿意无偿提供更多的课程实验报告，欢迎联系我：Yu_tai233@outlook.com。
